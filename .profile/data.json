@@ -1,0 +1,564 @@
+{
+ "key": "68061b9b",
+ "stars": 8,
+ "contributions": 131,
+ "repos": 25,
+ "followers": 4,
+ "languages": [
+  [
+   "C",
+   6935761
+  ],
+  [
+   "C++",
+   368294
+  ],
+  [
+   "CMake",
+   131539
+  ],
+  [
+   "Python",
+   24413
+  ],
+  [
+   "Vala",
+   17995
+  ],
+  [
+   "Perl",
+   10131
+  ],
+  [
+   "Roff",
+   962
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 12,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "bspWmek-dotfiles",
+   "url": "https://github.com/sdqfrmnsyh/bspWmek-dotfiles",
+   "text": "A clean and lightweight bspwm desktop environment for Arch Linux and CachyOS, designed for a fast, minimal, and keyboard-driven X11 workflow.",
+   "fork": false,
+   "stars": 3,
+   "language": "Shell",
+   "topics": [
+    "archlinux",
+    "bspwm",
+    "bspwm-dotfiles",
+    "bspwm-sxhkd",
+    "cachyos",
+    "customizations",
+    "desktop",
+    "dotfiles",
+    "dunst",
+    "dunstify"
+   ]
+  },
+  {
+   "name": "Wac-dotfiles",
+   "url": "https://github.com/sdqfrmnsyh/Wac-dotfiles",
+   "text": "Windows-inspired Openbox desktop for Arch Linux with a switchable macOS-style ricing mode.",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": [
+    "archlinux",
+    "cachyos",
+    "customization",
+    "desktop",
+    "dotfiles",
+    "dunst",
+    "gtk",
+    "linux",
+    "openbox",
+    "picom"
+   ]
+  },
+  {
+   "name": "Walper",
+   "url": "https://github.com/sdqfrmnsyh/Walper",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "taskmgr12",
+   "url": "https://github.com/sdqfrmnsyh/taskmgr12",
+   "text": "Task Manager 12 — Because Windows 11 was a beta test. A Linux task manager that looks like W11 but actually works. No telemetry, no forced updates, no Bing search in your Start Menu.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cplusplus",
+    "cpp",
+    "gnome",
+    "kde",
+    "linux",
+    "linux-desktop",
+    "parody",
+    "polkit",
+    "process-manager",
+    "qt"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "bspWmek-dotfiles",
+   "url": "https://github.com/sdqfrmnsyh/bspWmek-dotfiles",
+   "text": "A clean and lightweight bspwm desktop environment for Arch Linux and CachyOS, designed for a fast, minimal, and keyboard-driven X11 workflow.",
+   "fork": false,
+   "stars": 3,
+   "language": "Shell",
+   "topics": [
+    "archlinux",
+    "bspwm",
+    "bspwm-dotfiles",
+    "bspwm-sxhkd",
+    "cachyos",
+    "customizations",
+    "desktop",
+    "dotfiles",
+    "dunst",
+    "dunstify"
+   ]
+  },
+  {
+   "name": "Wac-dotfiles",
+   "url": "https://github.com/sdqfrmnsyh/Wac-dotfiles",
+   "text": "Windows-inspired Openbox desktop for Arch Linux with a switchable macOS-style ricing mode.",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": [
+    "archlinux",
+    "cachyos",
+    "customization",
+    "desktop",
+    "dotfiles",
+    "dunst",
+    "gtk",
+    "linux",
+    "openbox",
+    "picom"
+   ]
+  },
+  {
+   "name": "tuned-lowend",
+   "url": "https://github.com/sdqfrmnsyh/tuned-lowend",
+   "text": "TuneD profiles and global configuration tuned for low-end hardware.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "taskmgr12",
+   "url": "https://github.com/sdqfrmnsyh/taskmgr12",
+   "text": "Task Manager 12 — Because Windows 11 was a beta test. A Linux task manager that looks like W11 but actually works. No telemetry, no forced updates, no Bing search in your Start Menu.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "cplusplus",
+    "cpp",
+    "gnome",
+    "kde",
+    "linux",
+    "linux-desktop",
+    "parody",
+    "polkit",
+    "process-manager",
+    "qt"
+   ]
+  },
+  {
+   "name": "elstream",
+   "url": "https://github.com/sdqfrmnsyh/elstream",
+   "text": "Merubah keyboard kamu menjadi soundboard di linux",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "discord-phoenix-lite",
+   "url": "https://github.com/sdqfrmnsyh/discord-phoenix-lite",
+   "text": "Discord Phoenix Lite: telemetry blocker, Krisp removal, locale optimization, crash handler stub",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "bash",
+    "crash-handler",
+    "discord",
+    "discord-canary",
+    "discord-lite",
+    "discord-mod",
+    "discord-phoenix",
+    "discord-ptb",
+    "krisp",
+    "ld-preload"
+   ]
+  },
+  {
+   "name": "discord-phoenix-patch",
+   "url": "https://github.com/sdqfrmnsyh/discord-phoenix-patch",
+   "text": "Linux patch for Discord Phoenix: bypasses the client-side access gate and forces the launcher to open Phoenix automatically. Native ELF binary patching, no hardcoded offsets.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "mocktail",
+   "url": "https://github.com/sdqfrmnsyh/mocktail",
+   "text": "Experimental Roblox compatibility runtime for Linux and FreeBSD",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "scrot",
+   "url": "https://github.com/sdqfrmnsyh/scrot",
+   "text": "SCReenshOT - command line screen capture utility",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "snixembed",
+   "url": "https://github.com/sdqfrmnsyh/snixembed",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Vala",
+   "topics": []
+  },
+  {
+   "name": "xclip",
+   "url": "https://github.com/sdqfrmnsyh/xclip",
+   "text": "Command line interface to the X11 clipboard",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "jdm",
+   "url": "https://github.com/sdqfrmnsyh/jdm",
+   "text": "A lightweight Linux display manager written in C. It provides a simple terminal-based login screen, authenticates users through PAM, and launches the selected X11 or Wayland session from .desktop entries installed on the system.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "linux",
+    "login",
+    "pam",
+    "tui"
+   ]
+  },
+  {
+   "name": "rofi",
+   "url": "https://github.com/sdqfrmnsyh/rofi",
+   "text": "Rofi fork optimized for low-spec hardware (AMD A4-9125, 2 cores, 7GB RAM) — 723KB binary, LTO + bdver4 tuned, no thumbnailers/history/DE filtering, all .desktop files visible on minimal WMs.",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "application-launcher",
+    "c",
+    "dmenu",
+    "gtk",
+    "linux",
+    "low-spec",
+    "meson",
+    "optimization",
+    "rofi",
+    "wayland"
+   ]
+  },
+  {
+   "name": "polybar",
+   "url": "https://github.com/sdqfrmnsyh/polybar",
+   "text": "Polybar optimized build for AMD A4-9125 (2C/2T, 7.2GB RAM, Radeon R3 iGPU). MINSIZEREL build with -march=znver1, LTO, dead-code elimination.  All modules enabled: ALSA, PulseAudio, MPD, Network, i3, CURL, xkeyboard. Stripped binary ~2.5MB. Single-threaded build fits in low RAM (no swap).",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "link-time-optimization",
+    "linux",
+    "polybar",
+    "status-bar",
+    "minsizerel"
+   ]
+  },
+  {
+   "name": "picom",
+   "url": "https://github.com/sdqfrmnsyh/picom",
+   "text": "picom fork optimized for AMD integrated graphics (R3/R5) and low-end hardware.  Features xrender backend optimizations, source-level performance improvements,  and tuned defaults for smooth 60fps on resource-constrained systems.",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "compositor",
+    "compton",
+    "linux",
+    "picom",
+    "x11"
+   ]
+  },
+  {
+   "name": "ananicy-cpp",
+   "url": "https://github.com/sdqfrmnsyh/ananicy-cpp",
+   "text": "ananicy-cpp — Lightweight auto-nice daemon written in C++17. Automatically adjusts process priorities (nice, scheduler, I/O, cgroups) based on configurable rules. Optimized for low-spec hardware: 295KB stripped binary, ~5MB RSS, minimal CPU wakeups.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "administration",
+    "auto-nice",
+    "cgroups",
+    "cplusplus",
+    "cpp17",
+    "embedded",
+    "ionice",
+    "linux-daemon",
+    "linux-system",
+    "low-spec"
+   ]
+  },
+  {
+   "name": "bustd",
+   "url": "https://github.com/sdqfrmnsyh/bustd",
+   "text": "Ultra-lightweight OOM killer (~326KB binary, ~2MB RSS). Uses PSI + sysinfo syscall, adaptive polling (500ms-2s), mlockall() to prevent self-swap. Zero deps except libc. Linux 4.20+.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "daemon",
+    "hackathon",
+    "linux",
+    "oomkiller",
+    "out-of-memory",
+    "rust"
+   ]
+  },
+  {
+   "name": "discord-notelemetry",
+   "url": "https://github.com/sdqfrmnsyh/discord-notelemetry",
+   "text": "Discord launcher disabling all telemetry (Sentry, Crashpad, dc-telemetry, Analytics) + low-end optimizations. Survives updates via pacman hook.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "arch-linux",
+    "asar-patcher",
+    "discord",
+    "discord-desktop",
+    "electron",
+    "pacman-hook",
+    "privacy",
+    "telemetry-blocker",
+    "x11"
+   ]
+  },
+  {
+   "name": "ProjectSekai-Cursor-Pack",
+   "url": "https://github.com/sdqfrmnsyh/ProjectSekai-Cursor-Pack",
+   "text": "A collection of Project SEKAI: COLORFUL STAGE! themed Linux cursor packs, featuring character-inspired designs, static variants, and quick setup through LXAppearance or your desktop cursor settings.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "colorful-stage",
+    "cursor",
+    "linux",
+    "project-sekai"
+   ]
+  },
+  {
+   "name": "sdqfrmnsyh",
+   "url": "https://github.com/sdqfrmnsyh/sdqfrmnsyh",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Win10-Tint2",
+   "url": "https://github.com/sdqfrmnsyh/Win10-Tint2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "ultimate-fan-speed-asus",
+   "url": "https://github.com/sdqfrmnsyh/ultimate-fan-speed-asus",
+   "text": "Set to maximum fan speed in asus laptop",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "asusctl",
+    "asusd",
+    "fan",
+    "fan-control",
+    "fan-curve",
+    "fan-curve-management"
+   ]
+  },
+  {
+   "name": "chatgpt-bin",
+   "url": "https://github.com/sdqfrmnsyh/chatgpt-bin",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Walper",
+   "url": "https://github.com/sdqfrmnsyh/Walper",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "tint2",
+   "url": "https://github.com/sdqfrmnsyh/tint2",
+   "text": "Disable Tooltip in tint2, because disgusting for me....",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  }
+ ]
+}
