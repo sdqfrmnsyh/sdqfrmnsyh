@@ -1,5 +1,5 @@
 {
- "key": "9bcd8880",
+ "key": "f63ac0c4",
  "stars": 8,
  "contributions": 131,
  "repos": 25,
@@ -150,55 +150,6 @@
     "dotfiles",
     "dunst",
     "dunstify"
-   ]
-  },
-  {
-   "name": "Wac-dotfiles",
-   "url": "https://github.com/sdqfrmnsyh/Wac-dotfiles",
-   "text": "Windows-inspired Openbox desktop for Arch Linux with a switchable macOS-style ricing mode.",
-   "fork": false,
-   "stars": 2,
-   "language": "Shell",
-   "topics": [
-    "archlinux",
-    "cachyos",
-    "customization",
-    "desktop",
-    "dotfiles",
-    "dunst",
-    "gtk",
-    "linux",
-    "openbox",
-    "picom"
-   ]
-  },
-  {
-   "name": "Walper",
-   "url": "https://github.com/sdqfrmnsyh/Walper",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "taskmgr12",
-   "url": "https://github.com/sdqfrmnsyh/taskmgr12",
-   "text": "Task Manager 12 — Because Windows 11 was a beta test. A Linux task manager that looks like W11 but actually works. No telemetry, no forced updates, no Bing search in your Start Menu.",
-   "fork": false,
-   "stars": 1,
-   "language": "C++",
-   "topics": [
-    "cplusplus",
-    "cpp",
-    "gnome",
-    "kde",
-    "linux",
-    "linux-desktop",
-    "parody",
-    "polkit",
-    "process-manager",
-    "qt"
    ]
   }
  ],
